@@ -1,0 +1,96 @@
+# sekigan (隻眼) — btop Light Monochrome Teal-Grey Theme
+# Pale snow-mist canvas with muted slate-teal graphs and one canonical teal optic accent.
+
+# Main background
+theme[main_bg]="#edf2f1"
+
+# Main text color
+theme[main_fg]="#152423"
+
+# Title color for boxes
+theme[title]="#152423"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#0f766e"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#99f6e4"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#0f1c1c"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#566b69"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#2f4544"
+
+# Background color of the percentage meters
+theme[meter_bg]="#dce6e5"
+
+# Misc colors for processes box
+theme[proc_misc]="#0d9488"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#0f766e"
+theme[mem_box]="#2d6e68"
+theme[net_box]="#355c6e"
+theme[proc_box]="#0d9488"
+
+# Box divider line and small boxes line color
+theme[div_line]="#c2d1d0"
+
+# Temperature graph color (Muted Teal -> Ochre Slate -> Dusty Rose)
+theme[temp_start]="#2d6e68"
+theme[temp_mid]="#736846"
+theme[temp_end]="#7a4f55"
+
+# CPU graph colors (Optic Teal -> Deep Teal -> Steel Slate)
+theme[cpu_start]="#14b8a6"
+theme[cpu_mid]="#0f766e"
+theme[cpu_end]="#355c6e"
+
+# Mem/Disk free meter
+theme[free_start]="#14b8a6"
+theme[free_mid]="#0d9488"
+theme[free_end]="#2d6e68"
+
+# Mem/Disk cached meter
+theme[cached_start]="#355c6e"
+theme[cached_mid]="#0f766e"
+theme[cached_end]="#5c546b"
+
+# Mem/Disk available meter
+theme[available_start]="#8c7e55"
+theme[available_mid]="#736846"
+theme[available_end]="#7a4f55"
+
+# Mem/Disk used meter
+theme[used_start]="#0d9488"
+theme[used_mid]="#0f766e"
+theme[used_end]="#2f4544"
+
+# Download graph colors
+theme[download_start]="#14b8a6"
+theme[download_mid]="#0d9488"
+theme[download_end]="#355c6e"
+
+# Upload graph colors
+theme[upload_start]="#2d6e68"
+theme[upload_mid]="#736846"
+theme[upload_end]="#7a4f55"
+
+# Process box color gradient
+theme[process_start]="#14b8a6"
+theme[process_mid]="#0f766e"
+theme[process_end]="#355c6e"
+
+# Graph gradient colors (snow mist to deep charcoal-teal)
+theme[gradient_color_0]="#edf2f1"
+theme[gradient_color_1]="#dce6e5"
+theme[gradient_color_2]="#c2d1d0"
+theme[gradient_color_3]="#566b69"
+theme[gradient_color_4]="#2f4544"
+theme[gradient_color_5]="#152423"
+theme[gradient_color_6]="#0f766e"
+theme[gradient_color_7]="#14b8a6"

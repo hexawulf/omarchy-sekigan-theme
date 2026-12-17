@@ -1,0 +1,38 @@
+# omarchy-sekigan-theme — Ghostty (Light Monochrome Teal-Grey)
+# Derived from 0xWulf Canonical Teal Standard
+#
+# Install:
+#   mkdir -p ~/.config/ghostty/themes
+#   cp extras/ghostty/sekigan ~/.config/ghostty/themes/sekigan
+#
+# Activate in ~/.config/ghostty/config:
+#   theme = sekigan
+
+background = #EDF2F1
+foreground = #152423
+
+cursor-color = #0D9488
+cursor-text = #EDF2F1
+
+selection-background = #99F6E4
+selection-foreground = #0F1C1C
+
+# Normal colors (0-7)
+palette = 0=#152423
+palette = 1=#7A4F55
+palette = 2=#2D6E68
+palette = 3=#736846
+palette = 4=#355C6E
+palette = 5=#5C546B
+palette = 6=#0D9488
+palette = 7=#CBD6D4
+
+# Bright colors (8-15)
+palette = 8=#566B69
+palette = 9=#915E65
+palette = 10=#0F766E
+palette = 11=#8C7E55
+palette = 12=#467387
+palette = 13=#736985
+palette = 14=#14B8A6
+palette = 15=#F6FAF9

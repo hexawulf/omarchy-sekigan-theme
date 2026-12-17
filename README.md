@@ -1,0 +1,160 @@
+# sekigan: 隻眼 (*Sekigan no Shōkaiki*)
+
+> "The One-Eyed Sentinel." A light monochrome teal-grey theme for [Omarchy](https://omarchy.org/) built on the canonical 0xWulf teal standard.
+
+![sekigan concept artwork](previews/concept.jpg)
+
+## The story of *Sekigan no Shōkaiki*
+
+Far north along a snow-buried service road, pale teal-grey fog swallows the horizon. Wooden utility poles carry sagging wires down both sides of the tire ruts until the line disappears into whiteout.
+
+Halfway across the frozen plain, a derelict bipedal patrol machine stands motionless above the road. Tangled cables, frayed hoses, and rusted scrap hang from its heavy spherical hull. Four uneven antenna masts rise into the overcast sky. Below its splayed legs, dark boxy utility vehicles and a handful of bundled figures pause beside piles of splintered timber.
+
+Almost every surface in the valley stays cold and drained of color. Only the machine's single recessed optic still holds power. Its pale cyan-teal light (`#5EEAD4` to `#0D9488`) cuts through the winter mist and marks the road ahead.
+
+That silent landmark is **隻眼の哨戒機 (*Sekigan no Shōkaiki*)**, the one-eyed sentinel.
+
+**sekigan** brings that quiet winter monochrome to your desktop. Pale snow-mist surfaces (`#EDF2F1` and `#DCE6E5`) stay calm under long hours of code. Deep charcoal-teal text (`#152423`) holds crisp contrast, and desaturated ANSI hues keep syntax clear without visual noise. Canonical 0xWulf teal tokens (`#0F766E`, `#0D9488`, `#14B8A6`, `#99F6E4`) act as the sole bright signal.
+
+---
+
+## Previews
+
+| Concept banner (`隻眼の哨戒機`) | Palette and contrast preview (`omarchy agent look`) |
+|---|---|
+| ![sekigan concept banner](previews/concept.jpg) | ![sekigan palette preview](previews/palette.png) |
+
+### Boot and theme-switch intro
+
+Omarchy 4.5 and newer play [`backgrounds/intros/1-sekigan.mp4`](backgrounds/intros/1-sekigan.mp4) automatically at login or when you switch to **sekigan**. Ice fog sweeps across the snow road while the sentinel's lone teal optic pulses through the whiteout and settles onto the static wallpaper. Select the preview below for the full 2560x1440 video.
+
+[![sekigan winter whiteout intro preview](previews/intro-sekigan.webp)](backgrounds/intros/1-sekigan.mp4)
+
+---
+
+## Installation and activation
+
+### 1. Install and activate the theme
+
+```bash
+omarchy theme install https://github.com/hexawulf/omarchy-sekigan-theme.git
+omarchy theme set sekigan
+```
+
+You can also install from the Omarchy menu. Open **Install > Style > Theme**, paste the repository URL, and choose **Sekigan** under **Style > Theme** (`Super + Ctrl + Shift + Space`).
+
+### 2. Optional Hyprland window metrics
+
+For security, `omarchy theme install` ignores `.lua` files from cloned repositories. Omarchy still applies active and inactive window border colors (`#14B8A6` to `#0D9488`, inactive `#C2D1D0`) directly from `colors.toml`. To add `10px` rounded corners, airy gaps, and soft light-mode shadows, put this block in `~/.config/hypr/looknfeel.lua`:
+
+```lua
+hl.config({
+  general = {
+    gaps_in = 6,
+    gaps_out = 12,
+  },
+  decoration = {
+    rounding = 10,
+    shadow = {
+      enabled = true,
+      range = 20,
+      render_power = 3,
+      color = "rgba(15242326)",
+      color_inactive = "rgba(15242314)",
+    },
+  },
+})
+```
+
+Then reload Hyprland:
+
+```bash
+hyprctl reload && hyprctl configerrors
+```
+
+### 3. Ghostty light monochrome teal-grey theme (`sekigan`)
+
+[`extras/ghostty/sekigan`](extras/ghostty/sekigan) is a standalone Ghostty theme derived from the canonical 0xWulf teal standard. It lives under `extras/ghostty/` so `omarchy theme install` keeps it cleanly with no root terminal-config warnings.
+
+Install it from your local Omarchy theme folder:
+
+```bash
+mkdir -p ~/.config/ghostty/themes
+cp ~/.config/omarchy/themes/sekigan/extras/ghostty/sekigan ~/.config/ghostty/themes/sekigan
+```
+
+Then select it in `~/.config/ghostty/config`:
+
+```ini
+theme = sekigan
+```
+
+If your `~/.config/ghostty/config` loads Omarchy dynamic terminal theming, comment out the `config-file = ?"~/.local/state/omarchy/current/theme/ghostty.conf"` line or map `sekigan` inside an Omarchy `theme-set` hook. Reload open Ghostty windows with `omarchy-restart-terminal`.
+
+---
+
+## Monochrome teal-grey palette (light mode)
+
+Ninety-five percent of the palette stays in calm winter fog greys and charcoal-teal inks. Only the canonical 0xWulf teal tokens (`#0F766E`, `#0D9488`, `#14B8A6`, `#99F6E4`) carry chroma. Primary text (`#152423`) reaches 14.19:1 WCAG contrast on `#EDF2F1`, muted text (`#566B69`) reaches 5.02:1, and all desaturated syntax inks clear 4.8:1.
+
+### Base, surfaces, borders, and accents
+
+| Token | Role | Hex | OKLCH | Contrast on `#EDF2F1` |
+|---|---|---|---|---|
+| `background` | Primary surface (snow mist) | `#EDF2F1` | `oklch(0.957 0.0055 183.0)` | 1.00:1 |
+| `lighter_background` | Pale frost highlight | `#F6FAF9` | `oklch(0.982 0.0044 179.7)` | 1.07:1 |
+| `dark_background` | Secondary surface and frosted bar (`0.85` alpha) | `#DCE6E5` | `oklch(0.917 0.0108 189.8)` | 1.13:1 |
+| `darker_background` | Muted ice-fog border and recessed track | `#C2D1D0` | `oklch(0.849 0.0163 192.0)` | 1.39:1 |
+| `selection` | Canonical light-UI selection (`teal-200`) | `#99F6E4` | `oklch(0.910 0.0927 180.4)` | 1.11:1 |
+| `foreground` | Primary charcoal-teal text | `#152423` | `oklch(0.246 0.0205 190.6)` | 14.19:1 |
+| `bright_foreground` | Deep shadow charcoal | `#0F1C1C` | `oklch(0.214 0.0182 195.9)` | 15.44:1 |
+| `light_foreground` | Secondary charcoal-teal ink | `#2F4544` | `oklch(0.372 0.0275 192.5)` | 9.03:1 |
+| `muted` | Muted labels and comments | `#566B69` | `oklch(0.510 0.0253 189.3)` | 5.02:1 |
+| `accent` / `bright_green` | Deep teal syntax accent (`teal-700`) | `#0F766E` | `oklch(0.511 0.0861 186.4)` | 4.84:1 |
+| `cyan` / `icon_mark` | Active light-mode primary (`teal-600`) | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 3.31:1 |
+| `bright_cyan` | Canonical primary optic teal (`teal-500`) | `#14B8A6` | `oklch(0.704 0.1230 182.5)` | 2.20:1 |
+| `hyprland_active_border` | Active gradient (`teal-500` to `teal-600`) | `#14B8A6` to `#0D9488` | `oklch(0.704 0.1230 182.5)` to `oklch(0.600 0.1038 184.7)` | border |
+| `hyprland_inactive_border` | Winter-fog border | `#C2D1D0` | `oklch(0.849 0.0163 192.0)` | border |
+
+### Terminal ANSI 16 colors
+
+| Slot | Name | Hex | OKLCH | Contrast on `#EDF2F1` |
+|---|---|---|---|---|
+| Black (`0`) | Charcoal teal | `#152423` | `oklch(0.246 0.0205 190.6)` | 14.19:1 |
+| Bright Black (`8`) | Fog slate | `#566B69` | `oklch(0.510 0.0253 189.3)` | 5.02:1 |
+| Red (`1`) | Desaturated iron rose | `#7A4F55` | `oklch(0.477 0.0585 10.4)` | 6.04:1 |
+| Bright Red (`9`) | Muted rust rose | `#915E65` | `oklch(0.539 0.0673 10.6)` | 4.65:1 |
+| Green (`2`) | Frozen pine teal | `#2D6E68` | `oklch(0.495 0.0667 187.0)` | 5.24:1 |
+| Bright Green (`10`) | Deep canonical teal (`teal-700`) | `#0F766E` | `oklch(0.511 0.0861 186.4)` | 4.84:1 |
+| Yellow (`3`) | Weathered lichen | `#736846` | `oklch(0.519 0.0514 92.2)` | 4.89:1 |
+| Bright Yellow (`11`) | Pale winter ochre | `#8C7E55` | `oklch(0.596 0.0600 91.4)` | 3.55:1 |
+| Blue (`4`) | Cold steel blue | `#355C6E` | `oklch(0.453 0.0531 229.3)` | 6.39:1 |
+| Bright Blue (`12`) | Overcast slate blue | `#467387` | `oklch(0.531 0.0586 228.1)` | 4.57:1 |
+| Magenta (`5`) | Muted shadow violet | `#5C546B` | `oklch(0.462 0.0380 300.8)` | 6.33:1 |
+| Bright Magenta (`13`) | Pale haze violet | `#736985` | `oklch(0.540 0.0446 301.2)` | 4.54:1 |
+| Cyan (`6`) | Canonical light-mode teal (`teal-600`) | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 3.31:1 |
+| Bright Cyan (`14`) | Canonical optic teal (`teal-500`) | `#14B8A6` | `oklch(0.704 0.1230 182.5)` | 2.20:1 |
+| White (`7`) | Pale fog highlight | `#CBD6D4` | `oklch(0.869 0.0110 186.0)` | 1.32:1 |
+| Bright White (`15`) | Snow mist white | `#F6FAF9` | `oklch(0.982 0.0044 179.7)` | 1.07:1 |
+
+---
+
+## What this theme ships
+
+This repository targets Omarchy 4.x and keeps executable files out of the root directory so `omarchy theme install` runs with no warnings.
+
+- `colors.toml`: Light monochrome teal-grey palette (`mode = "light"`). Omarchy templates generate configs for Hyprland borders, foot, Ghostty, Alacritty, Kitty, Neovim, Helix, VS Code, Obsidian, Qt, GTK, Chromium, and Claude/Pi.
+- `shell.toml`: Omarchy Shell surface overrides for the frosted `#DCE6E5` top bar (`0.85` alpha), `#14B8A6` notification borders, `#0D9488` focus rings, and `#99F6E4` launcher selections.
+- `btop.theme`: Light monochrome teal-grey system monitor palette for CPU, memory, network, and disk graphs.
+- `extras/ghostty/sekigan`: Standalone monochrome teal-grey Ghostty theme.
+- `light.mode`: Light-mode marker file for older Omarchy versions.
+- `backgrounds/1-sekigan.jpg`: Clean 2720x1530 winter sentinel wallpaper.
+- `backgrounds/intros/1-sekigan.mp4`: 5.2-second winter whiteout and lone-optic boot intro (2560x1440, 24 fps, H.264).
+- `preview.png` and `previews/`: Palette preview, concept artwork banner (`隻眼の哨戒機`), and looping WebP intro preview.
+
+---
+
+## Author and license
+
+Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`).  
+Licensed under the [MIT License](LICENSE).
