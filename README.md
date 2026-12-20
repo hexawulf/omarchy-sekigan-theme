@@ -2,7 +2,7 @@
 
 > "The One-Eyed Sentinel." A light monochrome teal-grey theme for [Omarchy](https://omarchy.org/) built on the canonical 0xWulf teal standard.
 
-![sekigan concept artwork](previews/concept.jpg)
+![sekigan live desktop](previews/desktop.jpg)
 
 ## The story of *Sekigan no Shōkaiki*
 
@@ -20,9 +20,9 @@ That silent landmark is **隻眼の哨戒機 (*Sekigan no Shōkaiki*)**, the one
 
 ## Previews
 
-| Concept banner (`隻眼の哨戒機`) | Palette and contrast preview (`omarchy agent look`) |
-|---|---|
-| ![sekigan concept banner](previews/concept.jpg) | ![sekigan palette preview](previews/palette.png) |
+| Live desktop (Hyprland, Omarchy Shell, Ghostty) | Concept banner (`隻眼の哨戒機`) | Palette and contrast preview (`omarchy agent look`) |
+|---|---|---|
+| ![sekigan live desktop](previews/desktop.jpg) | ![sekigan concept banner](previews/concept.jpg) | ![sekigan palette preview](previews/palette.png) |
 
 ### Boot and theme-switch intro
 
@@ -150,7 +150,7 @@ This repository targets Omarchy 4.x and keeps executable files out of the root d
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-sekigan.jpg`: Clean 2720x1530 winter sentinel wallpaper.
 - `backgrounds/intros/1-sekigan.mp4`: 5.2-second winter whiteout and lone-optic boot intro (2560x1440, 24 fps, H.264).
-- `preview.png` and `previews/`: Palette preview, concept artwork banner (`隻眼の哨戒機`), and looping WebP intro preview.
+- `preview.png` and `previews/`: Live desktop (`1920x1080` preview), palette preview, concept artwork banner (`隻眼の哨戒機`), and looping WebP intro preview.
 
 ---
 
