@@ -140,8 +140,9 @@ Ninety-five percent of the palette stays in calm winter fog greys and charcoal-t
 | `light_foreground` | Secondary charcoal-teal ink | `#2F4544` | `oklch(0.372 0.0275 192.5)` | 9.03:1 |
 | `muted` | Muted labels and comments | `#566B69` | `oklch(0.510 0.0253 189.3)` | 5.02:1 |
 | `accent` / `bright_green` | Deep teal syntax accent (`teal-700`) | `#0F766E` | `oklch(0.511 0.0861 186.4)` | 4.84:1 |
-| `cyan` / `icon_mark` | Active light-mode primary (`teal-600`) | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 3.31:1 |
-| `bright_cyan` | Canonical primary optic teal (`teal-500`) | `#14B8A6` | `oklch(0.704 0.1230 182.5)` | 2.20:1 |
+| `cyan` | Deep optic teal for text (`teal-700`) | `#0F766E` | `oklch(0.511 0.0861 186.4)` | 4.84:1 |
+| `icon_mark` | App icon teal (`teal-600`) | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 3.31:1 |
+| `bright_cyan` | Active light-mode teal (`teal-600`) | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 3.31:1 |
 | `hyprland_active_border` | Active gradient (`teal-500` to `teal-600`) | `#14B8A6` to `#0D9488` | `oklch(0.704 0.1230 182.5)` to `oklch(0.600 0.1038 184.7)` | border |
 | `hyprland_inactive_border` | Winter-fog border | `#C2D1D0` | `oklch(0.849 0.0163 192.0)` | border |
 
@@ -161,8 +162,8 @@ Ninety-five percent of the palette stays in calm winter fog greys and charcoal-t
 | Bright Blue (`12`) | Overcast slate blue | `#467387` | `oklch(0.531 0.0586 228.1)` | 4.57:1 |
 | Magenta (`5`) | Muted shadow violet | `#5C546B` | `oklch(0.462 0.0380 300.8)` | 6.33:1 |
 | Bright Magenta (`13`) | Pale haze violet | `#736985` | `oklch(0.540 0.0446 301.2)` | 4.54:1 |
-| Cyan (`6`) | Canonical light-mode teal (`teal-600`) | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 3.31:1 |
-| Bright Cyan (`14`) | Canonical optic teal (`teal-500`) | `#14B8A6` | `oklch(0.704 0.1230 182.5)` | 2.20:1 |
+| Cyan (`6`) | Deep optic teal (`teal-700`) | `#0F766E` | `oklch(0.511 0.0861 186.4)` | 4.84:1 |
+| Bright Cyan (`14`) | Active light-mode teal (`teal-600`) | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 3.31:1 |
 | White (`7`) | Pale fog highlight | `#CBD6D4` | `oklch(0.869 0.0110 186.0)` | 1.32:1 |
 | Bright White (`15`) | Snow mist white | `#F6FAF9` | `oklch(0.982 0.0044 179.7)` | 1.07:1 |
 

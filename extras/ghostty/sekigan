@@ -24,7 +24,7 @@ palette = 2=#2D6E68
 palette = 3=#736846
 palette = 4=#355C6E
 palette = 5=#5C546B
-palette = 6=#0D9488
+palette = 6=#0F766E
 palette = 7=#CBD6D4
 
 # Bright colors (8-15)
@@ -34,5 +34,5 @@ palette = 10=#0F766E
 palette = 11=#8C7E55
 palette = 12=#467387
 palette = 13=#736985
-palette = 14=#14B8A6
+palette = 14=#0D9488
 palette = 15=#F6FAF9
