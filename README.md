@@ -91,6 +91,35 @@ theme = sekigan
 
 If your `~/.config/ghostty/config` loads Omarchy dynamic terminal theming, comment out the `config-file = ?"~/.local/state/omarchy/current/theme/ghostty.conf"` line or map `sekigan` inside an Omarchy `theme-set` hook. Reload open Ghostty windows with `omarchy-restart-terminal`.
 
+### 4. Optional Fastfetch theme
+
+[`extras/fastfetch/`](extras/fastfetch) holds a [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout with true-color pixel art. It shows the one-eyed sentinel, the telegraph poles, and the small group on the snow road. The text colors come from the Ghostty theme in this repository.
+
+![Sekigan Fastfetch theme in Ghostty](previews/fastfetch.png)
+
+An install from the Omarchy Marketplace can leave out the `extras/` folder, so clone the repository first:
+
+```bash
+git clone https://github.com/hexawulf/omarchy-sekigan-theme.git
+mkdir -p ~/.config/fastfetch/themes/sekigan
+cp omarchy-sekigan-theme/extras/fastfetch/{config.jsonc,logo.txt} ~/.config/fastfetch/themes/sekigan/
+```
+
+Show it once without changing your setup:
+
+```bash
+fastfetch -c ~/.config/fastfetch/themes/sekigan/config.jsonc
+```
+
+To make it the default, save a copy of your current config and link the new one:
+
+```bash
+[ -e ~/.config/fastfetch/config.jsonc ] && mv ~/.config/fastfetch/config.jsonc ~/.config/fastfetch/config.jsonc.bak
+ln -s ~/.config/fastfetch/themes/sekigan/config.jsonc ~/.config/fastfetch/config.jsonc
+```
+
+If you already use the Fastfetch hook from [Frost Echo](https://github.com/hexawulf/omarchy-frost-echo), skip the last step. The hook finds these files and switches to them when you select the theme.
+
 ---
 
 ## Monochrome teal-grey palette (light mode)
@@ -147,6 +176,7 @@ This repository targets Omarchy 4.x and keeps executable files out of the root d
 - `shell.toml`: Omarchy Shell surface overrides for the frosted `#DCE6E5` top bar (`0.85` alpha), `#14B8A6` notification borders, `#0D9488` focus rings, and `#99F6E4` launcher selections.
 - `btop.theme`: Light monochrome teal-grey system monitor palette for CPU, memory, network, and disk graphs.
 - `extras/ghostty/sekigan`: Standalone monochrome teal-grey Ghostty theme.
+- `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme.
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-sekigan.jpg`: Clean 2720x1530 winter sentinel wallpaper.
 - `backgrounds/intros/1-sekigan.mp4`: 5.2-second winter whiteout and lone-optic boot intro (2560x1440, 24 fps, H.264).
