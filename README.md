@@ -118,7 +118,7 @@ To make it the default, save a copy of your current config and link the new one:
 ln -s ~/.config/fastfetch/themes/sekigan/config.jsonc ~/.config/fastfetch/config.jsonc
 ```
 
-If you already use the Fastfetch hook from [Frost Echo](https://github.com/hexawulf/omarchy-frost-echo), skip the last step. The hook finds these files and switches to them when you select the theme.
+To switch the layout with the theme, use `fastfetch-theme.sh` from [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras) instead of these steps.
 
 ---
 
