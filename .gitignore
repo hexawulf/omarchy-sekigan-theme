@@ -1,3 +1,9 @@
 .DS_Store
 *.bak
 *.tmp
+
+# Intro videos stay local. The repository ships only the WebP preview.
+backgrounds/intros/
+*.mp4
+*.mkv
+*.mov
