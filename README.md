@@ -26,11 +26,9 @@ That silent landmark is **隻眼の哨戒機 (*Sekigan no Shōkaiki*)**, the one
 
 ### Boot and theme-switch intro
 
-The looping preview below shows the intro made for this theme. Ice fog sweeps across the snow road while the sentinel's lone teal optic pulses through the whiteout and settles onto the static wallpaper.
+Omarchy 4.5 and newer play [`backgrounds/intros/1-sekigan.mp4`](backgrounds/intros/1-sekigan.mp4) automatically at login or when you switch to **sekigan**. Ice fog sweeps across the snow road while the sentinel's lone teal optic pulses through the whiteout and settles onto the static wallpaper. Select the preview below for the full 2560x1440 video.
 
-The repository does not include the full video. Omarchy 4.5 and newer can play an intro at login and when you switch themes. To use your own clip, save it as `backgrounds/intros/1-sekigan.mp4` in the theme folder.
-
-![sekigan winter whiteout intro preview](previews/intro-sekigan.webp)
+[![sekigan winter whiteout intro preview](previews/intro-sekigan.webp)](backgrounds/intros/1-sekigan.mp4)
 
 ---
 
@@ -183,6 +181,7 @@ This repository targets Omarchy 4.x and keeps executable files out of the root d
 - `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme.
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-sekigan.jpg`: Clean 2720x1530 winter sentinel wallpaper.
+- `backgrounds/intros/1-sekigan.mp4`: 5.2-second winter whiteout and lone-optic boot intro (2560x1440, 24 fps, H.264).
 - `preview.png` and `previews/`: Live desktop (`1920x1080` preview), palette preview, concept artwork banner (`隻眼の哨戒機`), and looping WebP intro preview.
 
 ---
