@@ -2,6 +2,8 @@
 
 > "The One-Eyed Sentinel." A light monochrome teal-grey theme for [Omarchy](https://omarchy.org/) built on the canonical 0xWulf teal standard.
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/sekigan)
+
 ![sekigan live desktop](previews/desktop.jpg)
 
 ## The story of *Sekigan no Shōkaiki*
