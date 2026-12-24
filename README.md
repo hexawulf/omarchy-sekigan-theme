@@ -26,11 +26,17 @@ That silent landmark is **隻眼の哨戒機 (*Sekigan no Shōkaiki*)**, the one
 |---|---|---|
 | ![sekigan live desktop](previews/desktop.jpg) | ![sekigan concept banner](previews/concept.jpg) | ![sekigan palette preview](previews/palette.png) |
 
-### Boot and theme-switch intro
+### Intro
 
-Omarchy 4.5 and newer play [`backgrounds/intros/1-sekigan.mp4`](backgrounds/intros/1-sekigan.mp4) automatically at login or when you switch to **sekigan**. Ice fog sweeps across the snow road while the sentinel's lone teal optic pulses through the whiteout and settles onto the static wallpaper. Select the preview below for the full 2560x1440 video.
+[![The one-eyed sentinel walks out of the fog](previews/intro-sekigan.webp)](backgrounds/intros/1-sekigan.mp4)
 
-[![sekigan winter whiteout intro preview](previews/intro-sekigan.webp)](backgrounds/intros/1-sekigan.mp4)
+The snow road is empty. Then a huge shape appears in the fog, its teal eye lights up, and the sentinel walks toward you. It stops above the trucks and the picture becomes the wallpaper. Omarchy 4.5 and newer play [`backgrounds/intros/1-sekigan.mp4`](backgrounds/intros/1-sekigan.mp4) once, at login or when you switch to **sekigan**. The video is 3840x2160 and 9.5 seconds long.
+
+### Animated wallpaper
+
+[![The sentinel turns and its eye throws a beam of light across the plain](previews/loop-sekigan.webp)](backgrounds/loops/1-sekigan.mp4)
+
+After the intro, the sentinel keeps watch. It turns slowly, its eye throws a beam of teal light across the plain, and it blinks. Then it turns back to the road. The loop is 3840x2160 and 8 seconds long. The videos have no sound.
 
 ---
 
@@ -183,8 +189,9 @@ This repository targets Omarchy 4.x and keeps executable files out of the root d
 - `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme.
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-sekigan.jpg`: Clean 2720x1530 winter sentinel wallpaper.
-- `backgrounds/intros/1-sekigan.mp4`: 5.2-second winter whiteout and lone-optic boot intro (2560x1440, 24 fps, H.264).
-- `preview.png` and `previews/`: Live desktop (`1920x1080` preview), palette preview, concept artwork banner (`隻眼の哨戒機`), and looping WebP intro preview.
+- `backgrounds/intros/1-sekigan.mp4`: 9.5-second intro for login and theme switch (3840x2160, 24 fps, H.264).
+- `backgrounds/loops/1-sekigan.mp4`: 8-second animated wallpaper (3840x2160, 24 fps, H.264).
+- `preview.png` and `previews/`: Live desktop (`1920x1080` preview), palette preview, concept artwork banner (`隻眼の哨戒機`), and animated WebP previews of the intro and the loop.
 
 ---
 
@@ -192,3 +199,5 @@ This repository targets Omarchy 4.x and keeps executable files out of the root d
 
 Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`).  
 Licensed under the [MIT License](LICENSE).
+
+Google Veo 3.1 made the movement of the intro and the animated wallpaper at 1080p. The videos are enlarged to 4K.
