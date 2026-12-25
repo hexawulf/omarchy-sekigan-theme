@@ -11,39 +11,39 @@ theme[main_fg]="#152423"
 theme[title]="#152423"
 
 # Highlight color for keyboard shortcuts
-theme[hi_fg]="#0f766e"
+theme[hi_fg]="#0c6e66"
 
 # Background color of selected item in processes box
-theme[selected_bg]="#99f6e4"
+theme[selected_bg]="#c4dedc"
 
 # Foreground color of selected item in processes box
 theme[selected_fg]="#0f1c1c"
 
 # Color of inactive/disabled text
-theme[inactive_fg]="#566b69"
+theme[inactive_fg]="#4c615f"
 
 # Color of text appearing on top of graphs
 theme[graph_text]="#2f4544"
 
 # Background color of the percentage meters
-theme[meter_bg]="#dce6e5"
+theme[meter_bg]="#e0eae9"
 
 # Misc colors for processes box
-theme[proc_misc]="#0f766e"
+theme[proc_misc]="#0c6e66"
 
 # CPU, Memory, Network, Proc box outline colors
-theme[cpu_box]="#0f766e"
-theme[mem_box]="#2d6e68"
-theme[net_box]="#355c6e"
-theme[proc_box]="#0d9488"
+theme[cpu_box]="#0c6e66"
+theme[mem_box]="#386d41"
+theme[net_box]="#2d587a"
+theme[proc_box]="#0d8a80"
 
 # Box divider line and small boxes line color
 theme[div_line]="#c2d1d0"
 
-# Temperature graph color (Muted Teal -> Ochre Slate -> Dusty Rose)
-theme[temp_start]="#2d6e68"
-theme[temp_mid]="#736846"
-theme[temp_end]="#7a4f55"
+# Temperature graph color (Frosted Spruce -> Tarnished Brass -> Rust Oxide)
+theme[temp_start]="#386d41"
+theme[temp_mid]="#7a6328"
+theme[temp_end]="#9a434d"
 
 # CPU graph colors (Optic Teal -> Deep Teal -> Steel Slate)
 theme[cpu_start]="#14b8a6"

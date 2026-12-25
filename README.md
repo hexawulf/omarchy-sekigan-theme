@@ -22,9 +22,15 @@ That silent landmark is **隻眼の哨戒機 (*Sekigan no Shōkaiki*)**, the one
 
 ## Previews
 
-| Live desktop (Hyprland, Omarchy Shell, Ghostty) | Concept banner (`隻眼の哨戒機`) | Palette and contrast preview (`omarchy agent look`) |
-|---|---|---|
-| ![sekigan live desktop](previews/desktop.jpg) | ![sekigan concept banner](previews/concept.jpg) | ![sekigan palette preview](previews/palette.png) |
+| Live desktop (Hyprland, Omarchy Shell, Ghostty) | Concept banner (`隻眼の哨戒機`) |
+|---|---|
+| ![sekigan live desktop](previews/desktop.jpg) | ![sekigan concept banner](previews/concept.jpg) |
+
+| Ghostty ANSI & coding view | Tiled workflow, menu & notification |
+|---|---|
+| ![sekigan Ghostty coding view](previews/ghostty-coding.png) | ![sekigan tiled workflow](previews/workflow-tiled.png) |
+
+![sekigan palette card](previews/palette.png)
 
 ### Intro
 
@@ -166,7 +172,7 @@ To go back to the full layout, run the same command without `--compact`.
 
 ## Monochrome teal-grey palette (light mode)
 
-Ninety-five percent of the palette stays in calm winter fog greys and charcoal-teal inks. Only the canonical 0xWulf teal tokens (`#0F766E`, `#0D9488`, `#14B8A6`, `#99F6E4`) carry chroma. Primary text (`#152423`) reaches 14.19:1 WCAG contrast on `#EDF2F1`, muted text (`#566B69`) reaches 5.02:1, and all desaturated syntax inks clear 4.8:1.
+Most surfaces stay in calm winter fog greys and charcoal-teal inks, while muted winter-fog ANSI pigments give code and diffs clear hue separation. Primary text (`#152423`) reaches 14.19:1 WCAG contrast on `#EDF2F1`, muted text (`#4C615F`) reaches 5.84:1, and every normal ANSI ink clears 5.10:1.
 
 ### Base, surfaces, borders, and accents
 
@@ -174,17 +180,15 @@ Ninety-five percent of the palette stays in calm winter fog greys and charcoal-t
 |---|---|---|---|---|
 | `background` | Primary surface (snow mist) | `#EDF2F1` | `oklch(0.957 0.0055 183.0)` | 1.00:1 |
 | `lighter_background` | Pale frost highlight | `#F6FAF9` | `oklch(0.982 0.0044 179.7)` | 1.07:1 |
-| `dark_background` | Secondary surface and frosted bar (`0.85` alpha) | `#DCE6E5` | `oklch(0.917 0.0108 189.8)` | 1.13:1 |
+| `dark_background` | Secondary surface and frosted bar (`0.85` alpha) | `#E0EAE9` | `oklch(0.929 0.0108 189.8)` | 1.09:1 |
 | `darker_background` | Muted ice-fog border and recessed track | `#C2D1D0` | `oklch(0.849 0.0163 192.0)` | 1.39:1 |
-| `selection` | Canonical light-UI selection (`teal-200`) | `#99F6E4` | `oklch(0.910 0.0927 180.4)` | 1.11:1 |
+| `selection` | Misty teal selection wash | `#C4DEDC` | `oklch(0.881 0.0277 191.0)` | 1.25:1 |
 | `foreground` | Primary charcoal-teal text | `#152423` | `oklch(0.246 0.0205 190.6)` | 14.19:1 |
 | `bright_foreground` | Deep shadow charcoal | `#0F1C1C` | `oklch(0.214 0.0182 195.9)` | 15.44:1 |
 | `light_foreground` | Secondary charcoal-teal ink | `#2F4544` | `oklch(0.372 0.0275 192.5)` | 9.03:1 |
-| `muted` | Muted labels and comments | `#566B69` | `oklch(0.510 0.0253 189.3)` | 5.02:1 |
-| `accent` / `bright_green` | Deep teal syntax accent (`teal-700`) | `#0F766E` | `oklch(0.511 0.0861 186.4)` | 4.84:1 |
-| `cyan` | Deep optic teal for text (`teal-700`) | `#0F766E` | `oklch(0.511 0.0861 186.4)` | 4.84:1 |
-| `icon_mark` | App icon teal (`teal-600`) | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 3.31:1 |
-| `bright_cyan` | Active light-mode teal (`teal-600`) | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 3.31:1 |
+| `muted` | Muted labels and comments | `#4C615F` | `oklch(0.475 0.0256 189.2)` | 5.84:1 |
+| `accent` / `cyan` | Deep winter optic teal | `#0C6E66` | `oklch(0.486 0.0823 185.9)` | 5.40:1 |
+| `icon_mark` / `bright_cyan` | Active optic teal | `#0D8A80` | `oklch(0.571 0.0979 185.8)` | 3.74:1 |
 | `hyprland_active_border` | Active gradient (`teal-500` to `teal-600`) | `#14B8A6` to `#0D9488` | `oklch(0.704 0.1230 182.5)` to `oklch(0.600 0.1038 184.7)` | border |
 | `hyprland_inactive_border` | Winter-fog border | `#C2D1D0` | `oklch(0.849 0.0163 192.0)` | border |
 
@@ -193,19 +197,19 @@ Ninety-five percent of the palette stays in calm winter fog greys and charcoal-t
 | Slot | Name | Hex | OKLCH | Contrast on `#EDF2F1` |
 |---|---|---|---|---|
 | Black (`0`) | Charcoal teal | `#152423` | `oklch(0.246 0.0205 190.6)` | 14.19:1 |
-| Bright Black (`8`) | Fog slate | `#566B69` | `oklch(0.510 0.0253 189.3)` | 5.02:1 |
-| Red (`1`) | Desaturated iron rose | `#7A4F55` | `oklch(0.477 0.0585 10.4)` | 6.04:1 |
-| Bright Red (`9`) | Muted rust rose | `#915E65` | `oklch(0.539 0.0673 10.6)` | 4.65:1 |
-| Green (`2`) | Frozen pine teal | `#2D6E68` | `oklch(0.495 0.0667 187.0)` | 5.24:1 |
-| Bright Green (`10`) | Deep canonical teal (`teal-700`) | `#0F766E` | `oklch(0.511 0.0861 186.4)` | 4.84:1 |
-| Yellow (`3`) | Weathered lichen | `#736846` | `oklch(0.519 0.0514 92.2)` | 4.89:1 |
-| Bright Yellow (`11`) | Pale winter ochre | `#8C7E55` | `oklch(0.596 0.0600 91.4)` | 3.55:1 |
-| Blue (`4`) | Cold steel blue | `#355C6E` | `oklch(0.453 0.0531 229.3)` | 6.39:1 |
-| Bright Blue (`12`) | Overcast slate blue | `#467387` | `oklch(0.531 0.0586 228.1)` | 4.57:1 |
-| Magenta (`5`) | Muted shadow violet | `#5C546B` | `oklch(0.462 0.0380 300.8)` | 6.33:1 |
-| Bright Magenta (`13`) | Pale haze violet | `#736985` | `oklch(0.540 0.0446 301.2)` | 4.54:1 |
-| Cyan (`6`) | Deep optic teal (`teal-700`) | `#0F766E` | `oklch(0.511 0.0861 186.4)` | 4.84:1 |
-| Bright Cyan (`14`) | Active light-mode teal (`teal-600`) | `#0D9488` | `oklch(0.600 0.1038 184.7)` | 3.31:1 |
+| Bright Black (`8`) | Fog slate | `#4C615F` | `oklch(0.475 0.0256 189.2)` | 5.84:1 |
+| Red (`1`) | Rust oxide rose | `#9A434D` | `oklch(0.500 0.1166 15.3)` | 5.66:1 |
+| Bright Red (`9`) | Muted rust rose | `#B3525D` | `oklch(0.563 0.1264 15.0)` | 4.34:1 |
+| Green (`2`) | Frosted boreal spruce | `#386D41` | `oklch(0.486 0.0902 147.9)` | 5.41:1 |
+| Bright Green (`10`) | Pale boreal spruce | `#478552` | `oklch(0.561 0.1015 148.2)` | 3.91:1 |
+| Yellow (`3`) | Tarnished winter brass | `#7A6328` | `oklch(0.510 0.0824 87.7)` | 5.10:1 |
+| Bright Yellow (`11`) | Pale winter ochre | `#947A35` | `oklch(0.590 0.0933 88.5)` | 3.65:1 |
+| Blue (`4`) | Cold steel blue | `#2D587A` | `oklch(0.445 0.0739 244.4)` | 6.66:1 |
+| Bright Blue (`12`) | Overcast slate blue | `#3D6F96` | `oklch(0.524 0.0822 243.8)` | 4.75:1 |
+| Magenta (`5`) | Cold shadow plum | `#684A7C` | `oklch(0.462 0.0861 310.9)` | 6.50:1 |
+| Bright Magenta (`13`) | Pale haze plum | `#7F5C96` | `oklch(0.534 0.0966 311.1)` | 4.79:1 |
+| Cyan (`6`) | Deep winter optic teal | `#0C6E66` | `oklch(0.486 0.0823 185.9)` | 5.40:1 |
+| Bright Cyan (`14`) | Active optic teal | `#0D8A80` | `oklch(0.571 0.0979 185.8)` | 3.74:1 |
 | White (`7`) | Pale fog highlight | `#CBD6D4` | `oklch(0.869 0.0110 186.0)` | 1.32:1 |
 | Bright White (`15`) | Snow mist white | `#F6FAF9` | `oklch(0.982 0.0044 179.7)` | 1.07:1 |
 
