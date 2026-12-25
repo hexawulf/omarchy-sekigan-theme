@@ -36,7 +36,27 @@ The snow road is empty. Then a huge shape appears in the fog, its teal eye light
 
 [![The sentinel turns and its eye throws a beam of light across the plain](previews/loop-sekigan.webp)](backgrounds/loops/1-sekigan.mp4)
 
-After the intro, the sentinel keeps watch. It turns slowly, its eye throws a beam of teal light across the plain, and it blinks. Then it turns back to the road. The loop is 3840x2160 and 8 seconds long. The videos have no sound.
+After the intro, the sentinel keeps watch. It turns slowly, its eye throws a beam of teal light across the plain, and it blinks. Then it turns back to the road. The loop is 3840x2160 and 8 seconds long. The videos have no sound. You can [turn it off or on](#turn-the-animated-wallpaper-on-or-off) with one command.
+
+## Turn the animated wallpaper on or off
+
+Copy one of these commands into a terminal. You do not need to download anything first.
+
+**Off** (show the still wallpaper):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s off
+```
+
+**On** (play the animated wallpaper again):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s on
+```
+
+The switch works for every Omarchy theme with an animated wallpaper. It stays set after a restart, a theme change, or a theme update. The intro still plays once.
+
+**Power use:** The animated wallpaper plays all the time, like the ones in the stock Omarchy themes. It stops behind a fullscreen window. On a desktop with a GeForce RTX 2080 Ti, the graphics card used about 90 W with the animation and about 50 W with the still wallpaper. Other graphics cards can differ. The [Omarchy manual](https://github.com/omacom/omarchy/blob/HEAD/manual/40-backgrounds.md) says that laptops on battery show the still wallpaper.
 
 ---
 
@@ -128,6 +148,20 @@ ln -s ~/.config/fastfetch/themes/sekigan/config.jsonc ~/.config/fastfetch/config
 
 To switch the layout with the theme, use `fastfetch-theme.sh` from [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras) instead of these steps.
 
+#### Compact layout for small screens
+
+The compact layout needs only 61 columns and 18 rows. It fits half of a 1366x768 laptop screen.
+
+![Sekigan compact Fastfetch layout](previews/fastfetch-compact.png)
+
+```bash
+git clone https://github.com/hexawulf/omarchy-theme-extras.git
+cd omarchy-theme-extras
+./fastfetch-theme.sh install sekigan --compact
+```
+
+To go back to the full layout, run the same command without `--compact`.
+
 ---
 
 ## Monochrome teal-grey palette (light mode)
@@ -186,7 +220,7 @@ This repository targets Omarchy 4.x and keeps executable files out of the root d
 - `btop.theme`: Light monochrome teal-grey system monitor palette for CPU, memory, network, and disk graphs.
 - `chromium.theme`: Browser frame color that matches the top bar.
 - `extras/ghostty/sekigan`: Standalone monochrome teal-grey Ghostty theme.
-- `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme.
+- `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme, and a compact version of both (`config-compact.jsonc`, `logo-compact.txt`).
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-sekigan.jpg`: Clean 2720x1530 winter sentinel wallpaper.
 - `backgrounds/intros/1-sekigan.mp4`: 9.5-second intro for login and theme switch (3840x2160, 24 fps, H.264).
