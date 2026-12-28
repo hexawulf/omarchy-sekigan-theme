@@ -1,7 +1,6 @@
-# sekigan (隻眼 — 隻眼の哨戒機, Sekigan no Shōkaiki: "The One-Eyed Sentinel")
-# Bleak monochrome teal-grey winter light theme built around backgrounds/1-sekigan.jpg
-# and the canonical 0xWulf teal standard: pale ice-fog surfaces, charcoal-teal ink,
-# desaturated utility colors, and one luminous teal optic accent.
+# Sekigan (隻眼): "The One-Eyed Sentinel", light theme
+# Colors from backgrounds/1-sekigan.jpg: pale ice fog,
+# charcoal-teal ink, and one teal optic accent.
 mode = "light"
 
 accent = "#0c6e66"
@@ -9,7 +8,7 @@ selection = "#c4dedc"
 selection_foreground = "#0f1c1c"
 muted = "#4c615f"
 
-# Active border: the lone optic's canonical teal glow (#14B8A6 -> #0D9488).
+# Active border: teal optic glow, #14B8A6 to #0D9488.
 # Inactive border: muted winter-fog slate (#C2D1D0).
 hyprland_active_border = "rgba(14b8a6ee) rgba(0d9488ee) 45deg"
 hyprland_inactive_border = "rgba(c2d1d0dd)"
@@ -25,22 +24,22 @@ light_foreground = "#2f4544"
 bright_foreground = "#0f1c1c"
 
 red = "#9a434d"
-yellow = "#7a6328"
+yellow = "#7d621a"
 orange = "#8c5534"
-green = "#386d41"
+green = "#2d5b24"
 cyan = "#0c6e66"
-blue = "#2d587a"
-magenta = "#684a7c"
-brown = "#614f42"
+blue = "#255995"
+magenta = "#654676"
+brown = "#634a39"
 
 bright_red = "#b3525d"
-bright_yellow = "#947a35"
-bright_green = "#478552"
+bright_yellow = "#97792d"
+bright_green = "#417538"
 bright_cyan = "#0d8a80"
-bright_blue = "#3d6f96"
-bright_magenta = "#7f5c96"
+bright_blue = "#3972b5"
+bright_magenta = "#7f5c92"
 
-# Lone optic teal mark for Omarchy app icons and boot splash.
+# Optic teal for app icons and boot splash.
 icon_mark = "#0d8a80"
 splash_accent = "#0c6e66"
 splash_foreground = "#152423"

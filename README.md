@@ -16,7 +16,7 @@ Almost every surface in the valley stays cold and drained of color. Only the mac
 
 That silent landmark is **隻眼の哨戒機 (*Sekigan no Shōkaiki*)**, the one-eyed sentinel.
 
-**sekigan** brings that quiet winter monochrome to your desktop. Pale snow-mist surfaces (`#EDF2F1` and `#DCE6E5`) stay calm under long hours of code. Deep charcoal-teal text (`#152423`) holds crisp contrast, and desaturated ANSI hues keep syntax clear without visual noise. Canonical 0xWulf teal tokens (`#0F766E`, `#0D9488`, `#14B8A6`, `#99F6E4`) act as the sole bright signal.
+**sekigan** brings that quiet winter monochrome to your desktop. Pale snow-mist surfaces (`#EDF2F1` and `#E0EAE9`) stay calm under long hours of code. Deep charcoal-teal text (`#152423`) holds crisp contrast, and desaturated ANSI hues keep syntax clear without visual noise. Canonical 0xWulf teal tokens (`#0F766E`, `#0D9488`, `#14B8A6`) act as the sole bright signal.
 
 ---
 
@@ -172,7 +172,7 @@ To go back to the full layout, run the same command without `--compact`.
 
 ## Monochrome teal-grey palette (light mode)
 
-Most surfaces stay in calm winter fog greys and charcoal-teal inks, while muted winter-fog ANSI pigments give code and diffs clear hue separation. Primary text (`#152423`) reaches 14.19:1 WCAG contrast on `#EDF2F1`, muted text (`#4C615F`) reaches 5.84:1, and every normal ANSI ink clears 5.10:1.
+Most surfaces stay in calm winter fog greys and charcoal-teal inks, while muted winter-fog ANSI pigments give code and diffs clear hue separation. Primary text (`#152423`) reaches 14.19:1 WCAG contrast on `#EDF2F1`, muted text (`#4C615F`) reaches 5.84:1, and every normal ANSI ink clears 5.11:1. The code colors stay clearly apart, also in simulated red-green color blindness.
 
 ### Base, surfaces, borders, and accents
 
@@ -200,17 +200,17 @@ Most surfaces stay in calm winter fog greys and charcoal-teal inks, while muted 
 | Bright Black (`8`) | Fog slate | `#4C615F` | `oklch(0.475 0.0256 189.2)` | 5.84:1 |
 | Red (`1`) | Rust oxide rose | `#9A434D` | `oklch(0.500 0.1166 15.3)` | 5.66:1 |
 | Bright Red (`9`) | Muted rust rose | `#B3525D` | `oklch(0.563 0.1264 15.0)` | 4.34:1 |
-| Green (`2`) | Frosted boreal spruce | `#386D41` | `oklch(0.486 0.0902 147.9)` | 5.41:1 |
-| Bright Green (`10`) | Pale boreal spruce | `#478552` | `oklch(0.561 0.1015 148.2)` | 3.91:1 |
-| Yellow (`3`) | Tarnished winter brass | `#7A6328` | `oklch(0.510 0.0824 87.7)` | 5.10:1 |
-| Bright Yellow (`11`) | Pale winter ochre | `#947A35` | `oklch(0.590 0.0933 88.5)` | 3.65:1 |
-| Blue (`4`) | Cold steel blue | `#2D587A` | `oklch(0.445 0.0739 244.4)` | 6.66:1 |
-| Bright Blue (`12`) | Overcast slate blue | `#3D6F96` | `oklch(0.524 0.0822 243.8)` | 4.75:1 |
-| Magenta (`5`) | Cold shadow plum | `#684A7C` | `oklch(0.462 0.0861 310.9)` | 6.50:1 |
-| Bright Magenta (`13`) | Pale haze plum | `#7F5C96` | `oklch(0.534 0.0966 311.1)` | 4.79:1 |
+| Green (`2`) | Frosted boreal spruce | `#2D5B24` | `oklch(0.424 0.0988 140.5)` | 7.05:1 |
+| Bright Green (`10`) | Pale boreal spruce | `#417538` | `oklch(0.510 0.1073 140.8)` | 4.85:1 |
+| Yellow (`3`) | Tarnished winter brass | `#7D621A` | `oklch(0.510 0.0932 87.1)` | 5.11:1 |
+| Bright Yellow (`11`) | Pale winter ochre | `#97792D` | `oklch(0.590 0.1002 87.0)` | 3.65:1 |
+| Blue (`4`) | Cold steel blue | `#255995` | `oklch(0.460 0.1125 254.1)` | 6.31:1 |
+| Bright Blue (`12`) | Clear winter blue | `#3972B5` | `oklch(0.546 0.1211 254.0)` | 4.37:1 |
+| Magenta (`5`) | Cold shadow plum | `#654676` | `oklch(0.448 0.0844 312.9)` | 6.90:1 |
+| Bright Magenta (`13`) | Pale haze plum | `#7F5C92` | `oklch(0.532 0.0914 313.2)` | 4.83:1 |
 | Cyan (`6`) | Deep winter optic teal | `#0C6E66` | `oklch(0.486 0.0823 185.9)` | 5.40:1 |
 | Bright Cyan (`14`) | Active optic teal | `#0D8A80` | `oklch(0.571 0.0979 185.8)` | 3.74:1 |
-| White (`7`) | Pale fog highlight | `#CBD6D4` | `oklch(0.869 0.0110 186.0)` | 1.32:1 |
+| White (`7`) | Pale fog highlight | `#CBD6D4` | `oklch(0.867 0.0122 184.0)` | 1.32:1 |
 | Bright White (`15`) | Snow mist white | `#F6FAF9` | `oklch(0.982 0.0044 179.7)` | 1.07:1 |
 
 ---
@@ -220,7 +220,7 @@ Most surfaces stay in calm winter fog greys and charcoal-teal inks, while muted 
 This repository targets Omarchy 4.x and keeps executable files out of the root directory so `omarchy theme install` runs with no warnings.
 
 - `colors.toml`: Light monochrome teal-grey palette (`mode = "light"`). Omarchy templates generate configs for Hyprland borders, foot, Ghostty, Alacritty, Kitty, Neovim, Helix, VS Code, Obsidian, Qt, GTK, Chromium, and Claude/Pi.
-- `shell.toml`: Omarchy Shell surface overrides for the frosted `#DCE6E5` top bar (`0.85` alpha), `#14B8A6` notification borders, `#0D9488` focus rings, and `#99F6E4` launcher selections.
+- `shell.toml`: Omarchy Shell surface overrides for the frosted `#E0EAE9` top bar (`0.85` alpha), `#14B8A6` notification borders, `#0D9488` focus rings, and `#C4DEDC` launcher selections.
 - `btop.theme`: Light monochrome teal-grey system monitor palette for CPU, memory, network, and disk graphs.
 - `chromium.theme`: Browser frame color that matches the top bar.
 - `extras/ghostty/sekigan`: Standalone monochrome teal-grey Ghostty theme.

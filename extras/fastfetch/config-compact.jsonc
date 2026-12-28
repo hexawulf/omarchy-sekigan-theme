@@ -17,7 +17,7 @@
     "break",
     {
       "type": "custom",
-      "format": "\u001b[1;38;2;15;118;110m隻眼の哨戒機  Sekigan  ·  Snow\u001b[0m"
+      "format": "\u001b[1;38;2;12;110;102m隻眼の哨戒機  Sekigan  ·  Snow\u001b[0m"
     },
     {
       "type": "custom",
@@ -27,65 +27,65 @@
       "type": "command",
       "text": "version=$(omarchy-version) && echo \"Omarchy $version\"",
       "key": "",
-      "keyColor": "38;2;53;92;110"
+      "keyColor": "38;2;37;89;149"
     },
     {
       "type": "kernel",
       "key": "",
-      "keyColor": "38;2;53;92;110"
+      "keyColor": "38;2;37;89;149"
     },
     {
       "type": "wm",
       "key": "",
-      "keyColor": "38;2;53;92;110"
+      "keyColor": "38;2;37;89;149"
     },
     {
       "type": "packages",
       "key": "󰏖",
-      "keyColor": "38;2;53;92;110"
+      "keyColor": "38;2;37;89;149"
     },
     {
       "type": "cpu",
       "format": "{name}",
       "key": "",
-      "keyColor": "38;2;15;118;110"
+      "keyColor": "38;2;12;110;102"
     },
     {
       "type": "gpu",
       "detectionMethod": "pci",
       "format": "{name}",
       "key": "",
-      "keyColor": "38;2;15;118;110"
+      "keyColor": "38;2;12;110;102"
     },
     {
       "type": "display",
       "key": "󱄄",
-      "keyColor": "38;2;15;118;110",
+      "keyColor": "38;2;12;110;102",
       "format": "{width}x{height} @ {refresh-rate} Hz"
     },
     {
       "type": "disk",
       "key": "󰋊",
-      "keyColor": "38;2;15;118;110",
+      "keyColor": "38;2;12;110;102",
       "folders": "/",
       "format": "{size-used} / {size-total} ({size-percentage})"
     },
     {
       "type": "memory",
       "key": "",
-      "keyColor": "38;2;15;118;110"
+      "keyColor": "38;2;12;110;102"
     },
     {
       "type": "command",
       "text": "up=$(cut -d. -f1 /proc/uptime); d=$((up / 86400)); h=$((up % 86400 / 3600)); m=$((up % 3600 / 60)); if [ \"$d\" -gt 0 ]; then omarchy-i18n agents.durationDaysHours \"$d\" \"$h\"; elif [ \"$h\" -gt 0 ]; then omarchy-i18n battery.durationHoursMinutes \"$h\" \"$m\"; else omarchy-i18n battery.durationMinutes \"$m\"; fi",
       "key": "󱫐",
-      "keyColor": "38;2;92;84;107"
+      "keyColor": "38;2;101;70;118"
     },
     {
       "type": "command",
-      "text": "theme=$(omarchy-theme-current); printf '%s  \\033[38;2;21;36;35m●\\033[38;2;53;92;110m●\\033[38;2;15;118;110m●\\033[38;2;45;110;104m●\\033[38;2;115;104;70m●\\033[38;2;122;79;85m●\\033[38;2;92;84;107m●\\033[38;2;13;148;136m●\\033[38;2;70;115;135m●\\033[0m\\n' \"$theme\"",
+      "text": "theme=$(omarchy-theme-current); printf '%s  \\033[38;2;21;36;35m●\\033[38;2;37;89;149m●\\033[38;2;12;110;102m●\\033[38;2;45;91;36m●\\033[38;2;125;98;26m●\\033[38;2;154;67;77m●\\033[38;2;101;70;118m●\\033[38;2;13;138;128m●\\033[38;2;57;114;181m●\\033[0m\\n' \"$theme\"",
       "key": "󰸌",
-      "keyColor": "38;2;92;84;107"
+      "keyColor": "38;2;101;70;118"
     },
     {
       "type": "custom",

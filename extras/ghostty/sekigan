@@ -20,19 +20,19 @@ selection-foreground = #0F1C1C
 # Normal colors (0-7)
 palette = 0=#152423
 palette = 1=#9A434D
-palette = 2=#386D41
-palette = 3=#7A6328
-palette = 4=#2D587A
-palette = 5=#684A7C
+palette = 2=#2D5B24
+palette = 3=#7D621A
+palette = 4=#255995
+palette = 5=#654676
 palette = 6=#0C6E66
 palette = 7=#CBD6D4
 
 # Bright colors (8-15)
 palette = 8=#4C615F
 palette = 9=#B3525D
-palette = 10=#478552
-palette = 11=#947A35
-palette = 12=#3D6F96
-palette = 13=#7F5C96
+palette = 10=#417538
+palette = 11=#97792D
+palette = 12=#3972B5
+palette = 13=#7F5C92
 palette = 14=#0D8A80
 palette = 15=#F6FAF9

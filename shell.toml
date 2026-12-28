@@ -1,6 +1,6 @@
 # sekigan (隻眼) — Omarchy Shell surface tokens
 # Frosted winter-fog top bar, desaturated charcoal-teal chrome,
-# and canonical 0xWulf teal optic accents (#0D9488 / #14B8A6 / #99F6E4).
+# and canonical 0xWulf teal optic accents (#0D9488 / #14B8A6).
 
 [bar]
 background = "#e0eae9"
