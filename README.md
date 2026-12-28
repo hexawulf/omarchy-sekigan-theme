@@ -1,8 +1,12 @@
+<div align="center">
+
 # sekigan: 隻眼 (*Sekigan no Shōkaiki*)
 
-> "The One-Eyed Sentinel." A light monochrome teal-grey theme for [Omarchy](https://omarchy.org/) built on the canonical 0xWulf teal standard.
+"The One-Eyed Sentinel." A light monochrome teal-grey theme for [Omarchy](https://omarchy.org/) built on the canonical 0xWulf teal standard.
 
 [![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/sekigan)
+
+</div>
 
 ![sekigan live desktop](previews/desktop.jpg)
 
